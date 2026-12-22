@@ -1,0 +1,194 @@
+{
+  "aboutHero": {
+    "width": 3000,
+    "height": 2000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#938665"
+  },
+  "hero": {
+    "width": 3200,
+    "height": 2571,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#66603c"
+  },
+  "interlude": {
+    "width": 2469,
+    "height": 3400,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#cda785"
+  },
+  "introMoment": {
+    "width": 3000,
+    "height": 2090,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#818791"
+  },
+  "introPortrait": {
+    "width": 2267,
+    "height": 3400,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2267
+    ],
+    "tone": "#6e6352"
+  },
+  "invitation": {
+    "width": 2448,
+    "height": 3264,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#855d43"
+  },
+  "involvedHero": {
+    "width": 3000,
+    "height": 2641,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#836e65"
+  },
+  "pillarAwareness": {
+    "width": 3000,
+    "height": 2000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#6f7773"
+  },
+  "pillarBoys": {
+    "width": 3000,
+    "height": 2000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#a8a08d"
+  },
+  "pillarFilm": {
+    "width": 2555,
+    "height": 3400,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#41372d"
+  },
+  "pillarSkills": {
+    "width": 3000,
+    "height": 2000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#756149"
+  },
+  "pillarSpaces": {
+    "width": 3000,
+    "height": 2003,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#695b41"
+  },
+  "projectSolar": {
+    "width": 2699,
+    "height": 2216,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#5d4943"
+  },
+  "projectThreads": {
+    "width": 2550,
+    "height": 3400,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#6d6b58"
+  },
+  "projectWeight": {
+    "width": 3200,
+    "height": 2852,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "tone": "#07050c"
+  },
+  "serve": {
+    "width": 2267,
+    "height": 3400,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2267
+    ],
+    "tone": "#6b604e"
+  }
+}
