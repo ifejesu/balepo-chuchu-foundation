@@ -11,7 +11,7 @@ export const pages: Record<string, PageMeta> = {
   '/about': {
     title: `About Us | ${site.name}`,
     description:
-      'Meet the communities the Balepo Chuchu Foundation aims to serve and the five values that guide our work.',
+      'The mission, vision and values of the Balepo Chuchu Foundation, and the people and communities it aims to serve.',
   },
   '/get-involved': {
     title: `Get Involved & Contact | ${site.name}`,

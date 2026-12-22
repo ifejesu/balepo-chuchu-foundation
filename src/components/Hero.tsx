@@ -17,9 +17,9 @@ export function Hero() {
         <div className="enter" style={delay(80)}>
           <Label>Balepo Chuchu Foundation</Label>
         </div>
-        <h1 className="display text-hero mt-6 lg:mt-7">
-          <span className="enter block" style={delay(160)}>Every Mind Matters.</span>
-          <span className="enter block" style={delay(260)}>Every Story Deserves</span>
+        <h1 className="display text-hero mt-6 tracking-[-0.022em] [word-spacing:0.05em] lg:mt-7">
+          <span className="enter block" style={delay(160)}>Every Mind Matters.</span>{' '}
+          <span className="enter block" style={delay(260)}>Every Story Deserves</span>{' '}
           <span className="enter block w-fit" style={delay(360)}>
             <em className="relative">
               to Be Heard.
@@ -35,7 +35,7 @@ export function Hero() {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-9 gap-y-3">
               <ButtonLink to="/#our-work" tone="ivory">Explore Our Work</ButtonLink>
-              <TextLink to="/#purpose">Discover Our Mission</TextLink>
+              <TextLink to="/about#purpose">Discover Our Mission</TextLink>
             </div>
           </div>
           <div className="enter hidden items-center gap-4 text-[0.9375rem] font-semibold lg:flex" style={delay(700)} aria-hidden="true">
