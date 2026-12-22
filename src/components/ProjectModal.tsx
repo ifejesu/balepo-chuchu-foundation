@@ -27,12 +27,17 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
             <div className="px-(--gutter) pb-16 pt-10 lg:px-14 lg:pt-8">
               {shown.status && <p className="label mb-5 text-forest">{shown.status}</p>}
               <h2 id="project-title" className="display text-title text-forest">{shown.title}</h2>
-              <p className="display text-lead mt-7 text-forest">{shown.purpose}</p>
-              <dl className="my-10 max-w-[34rem] border-t border-forest/25">
-                <dt className="mt-6 font-semibold text-forest">Who it’s for</dt>
-                <dd className="mt-2">{shown.audience}</dd>
-                <dt className="mt-6 font-semibold text-forest">Intended impact</dt>
-                <dd className="mt-2">{shown.impact}</dd>
+              <dl className="my-10 max-w-[36rem]">
+                {[
+                  ['Purpose', shown.purpose],
+                  ['Who it’s for', shown.audience],
+                  ['Intended impact', shown.impact],
+                ].map(([term, detail]) => (
+                  <div key={term} className="border-t border-forest/25 py-6">
+                    <dt className="font-semibold text-forest">{term}</dt>
+                    <dd className="display mt-2 text-[clamp(1.25rem,1.1rem+0.6vw,1.5rem)] leading-snug text-forest">{detail}</dd>
+                  </div>
+                ))}
               </dl>
               <div>
                 <ButtonLink to={enquiryLink('partnership', shown.id)} tone="forest" onClick={onClose}>

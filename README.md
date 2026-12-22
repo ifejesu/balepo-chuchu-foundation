@@ -31,7 +31,7 @@ npm run dev
 | What | Where |
 | --- | --- |
 | Name, logo, mission, vision, founder, email, phone, social links, navigation | `src/data/site.ts` |
-| Our story, values, who we serve, objectives, accountability statement | `src/data/about.ts` |
+| Our story, five values, who we serve, objectives, accountability statement | `src/data/about.ts` |
 | Five pillars | `src/data/pillars.ts` |
 | Signature projects | `src/data/projects.ts` |
 | Ways to get involved | `src/data/involvement.ts` |
@@ -48,7 +48,8 @@ npm run dev
 `favicon.svg`, `apple-touch-icon.png` and `social.jpg` in `public`.
 
 **Add the founder's portrait and message:** fill in `founder.portrait` and `founder.message` in
-`src/data/site.ts`. The section rearranges itself.
+`src/data/site.ts`. The founder section appears on the About page once
+either one is added.
 
 ## Deploy
 

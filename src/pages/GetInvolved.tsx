@@ -73,7 +73,7 @@ export default function GetInvolved() {
               </div>
             </div>
           </div>
-          <div id="contact" tabIndex={-1} className="px-(--gutter) py-[clamp(3.5rem,3rem+4vw,7.5rem)] lg:pl-[clamp(3rem,6vw,7rem)] lg:pr-(--bleed)">
+          <div id="contact" tabIndex={-1} role="group" aria-labelledby="enquiry-title" className="px-(--gutter) py-[clamp(3.5rem,3rem+4vw,7.5rem)] lg:pl-[clamp(3rem,6vw,7rem)] lg:pr-(--bleed)">
             <EnquiryForm />
           </div>
         </div>

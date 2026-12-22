@@ -1,28 +1,31 @@
 import type { CSSProperties } from 'react'
+import { TextLink } from '../components/Actions'
+import { FounderIntroduction } from '../components/FounderIntroduction'
 import { ClosingCTA } from '../components/GetInvolvedCTA'
 import { Photo } from '../components/Photo'
 import { Reveal } from '../components/ScrollReveal'
 import { SectionHeading } from '../components/SectionHeading'
 import { Thread } from '../components/Thread'
 import { accountability, communities, objectives, story, values } from '../data/about'
+import { founder } from '../data/site'
 
 export default function About() {
   return (
     <>
       {/* Hero: headline first, then a photograph that runs off the right-hand edge */}
-      <section className="pt-[calc(var(--header)+clamp(2.5rem,6vw,5.5rem))]">
+      <section className="pb-[clamp(4rem,3rem+4vw,7rem)] pt-[calc(var(--header)+clamp(2.5rem,6vw,5.5rem))]">
         <div className="shell">
           <h1 className="display text-hero enter text-forest">
-            It starts with
-            <br className="hidden sm:block" /> a simple{' '}
+            No one should have
+            <br className="hidden sm:block" /> to struggle{' '}
             <em className="relative inline-block text-terracotta">
-              question.
+              in silence.
               <Thread shape="underline" className="absolute -bottom-[0.14em] left-0 h-[0.18em] w-full text-gold" />
             </em>
           </h1>
           <div className="mt-12 grid gap-y-10 lg:grid-12 lg:mt-20">
             <p className="enter max-w-[34rem] lg:col-span-3 lg:self-end lg:pb-2" style={{ '--delay': '140ms' } as CSSProperties}>
-              When a young person is told to be strong, who makes room for them to say how they really feel?
+              Why the foundation exists, the values that guide us and the people we want to reach.
             </p>
             <div className="enter -mr-(--bleed) ml-[10%] lg:col-span-9 lg:ml-0" style={{ '--delay': '240ms' } as CSSProperties}>
               <Photo id="aboutHero" priority sizes="(min-width: 64rem) 78vw, 92vw" className="settle aspect-[4/5] sm:aspect-[3/2] lg:aspect-[16/9] lg:max-h-[84vh] lg:w-full" />
@@ -41,6 +44,9 @@ export default function About() {
             </Reveal>
             <Reveal className="mt-8 max-w-[38rem] lg:ml-auto lg:mt-12">
               <p>{story.detail}</p>
+              <div className="mt-7 text-forest">
+                <TextLink to="/#purpose">Read our mission and vision</TextLink>
+              </div>
             </Reveal>
           </div>
         </div>
@@ -75,15 +81,21 @@ export default function About() {
             <SectionHeading label="Who we serve">For those whose stories are <em>often overlooked.</em></SectionHeading>
           </Reveal>
           <Reveal delay={100}>
-            <ul className="mt-8">
-              {communities.map((c) => (
-                <li key={c} className="display border-t border-ivory/25 py-4.5 text-[clamp(1.25rem,1.1rem+0.6vw,1.625rem)] leading-snug last:border-b">{c}</li>
+            <ul className="mt-12 space-y-9 lg:mt-14">
+              {communities.map(({ name, text }) => (
+                <li key={name}>
+                  <p className="display text-sub">{name}</p>
+                  <p className="mt-2 max-w-[30rem] text-ivory/85">{text}</p>
+                </li>
               ))}
             </ul>
           </Reveal>
         </div>
         <Photo id="serve" sizes="(min-width: 64rem) 42vw, 100vw" className="aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:min-h-full" />
       </section>
+
+      {/* Appears once an official portrait or message is added in src/data/site.ts */}
+      {(founder.portrait || founder.message.length > 0) && <FounderIntroduction />}
 
       {/* Looking ahead */}
       <section className="section-y bg-white">
