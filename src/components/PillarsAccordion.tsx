@@ -18,7 +18,7 @@ export function PillarsAccordion() {
         <Reveal className="grid items-end gap-y-8 text-forest lg:grid-12">
           <SectionHeading label="Our work" className="lg:col-span-7">
             Five pillars.
-            <br />
+            <br />{' '}
             <em>One shared purpose.</em>
           </SectionHeading>
           <p className="max-w-[30rem] text-charcoal lg:col-span-4 lg:col-start-9 lg:pb-2">

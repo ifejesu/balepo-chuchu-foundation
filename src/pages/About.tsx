@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react'
-import { TextLink } from '../components/Actions'
 import { FounderIntroduction } from '../components/FounderIntroduction'
 import { ClosingCTA } from '../components/GetInvolvedCTA'
+import { MissionVision } from '../components/MissionVision'
 import { Photo } from '../components/Photo'
 import { Reveal } from '../components/ScrollReveal'
 import { SectionHeading } from '../components/SectionHeading'
@@ -44,13 +44,12 @@ export default function About() {
             </Reveal>
             <Reveal className="mt-8 max-w-[38rem] lg:ml-auto lg:mt-12">
               <p>{story.detail}</p>
-              <div className="mt-7 text-forest">
-                <TextLink to="/#purpose">Read our mission and vision</TextLink>
-              </div>
             </Reveal>
           </div>
         </div>
       </section>
+
+      <MissionVision />
 
       {/* Values: a typographic index */}
       <section className="section-y">

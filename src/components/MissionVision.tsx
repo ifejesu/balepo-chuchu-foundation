@@ -2,7 +2,7 @@ import { mission, vision } from '../data/site'
 import { Reveal } from './ScrollReveal'
 import { Thread } from './Thread'
 
-/** The homepage declaration. */
+/** The full statement, shown once: on the About page. */
 export function MissionVision() {
   return (
     <section id="purpose" tabIndex={-1} aria-labelledby="purpose-title" className="section-y relative isolate overflow-hidden bg-forest text-ivory">

@@ -5,7 +5,7 @@ import { SectionHeading } from './SectionHeading'
 
 export function FoundationIntroduction() {
   return (
-    <section className="section-y">
+    <section className="section-y !pb-0">
       <div className="shell lg:grid-12 lg:grid-rows-[auto_auto]">
         <Reveal className="lg:col-start-6 lg:col-end-13 lg:row-start-1 lg:pl-6">
           <SectionHeading label="Who we are" className="text-forest">

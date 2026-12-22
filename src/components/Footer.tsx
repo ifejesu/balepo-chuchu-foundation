@@ -11,7 +11,7 @@ export function Footer() {
       <div className="shell pt-[clamp(4.5rem,3rem+6vw,9rem)] pb-8">
         <p className="display text-[clamp(2.75rem,0.8rem+8.4vw,9rem)] leading-[0.98] tracking-[-0.035em]">
           Seen. Heard.
-          <br />
+          <br />{' '}
           <em className="text-sage">Supported. Empowered.</em>
         </p>
 
