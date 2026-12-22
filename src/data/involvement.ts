@@ -3,38 +3,38 @@ import type { EnquiryTypeId } from './enquiry'
 export const pathways: { title: string; text: string; action: string; type: EnquiryTypeId }[] = [
   {
     title: 'Become a Volunteer',
-    text: 'Contribute your time, skills and experience to support our initiatives and community activities.',
+    text: 'Give your time at a workshop or community event.',
     action: 'Offer your time',
     type: 'volunteering',
   },
   {
     title: 'Partner With Us',
-    text: 'Work with us to develop meaningful programmes and create opportunities for lasting social change.',
+    text: 'Plan a joint initiative with the foundation.',
     action: 'Discuss a partnership',
     type: 'partnership',
   },
   {
     title: 'Support a Programme',
-    text: 'Help advance a specific area of our work through resources, expertise or other forms of support.',
+    text: 'Offer equipment, expertise or space for a programme.',
     action: 'Choose a programme',
     type: 'programme-support',
   },
   {
     title: 'Corporate Sponsorship',
-    text: 'Explore opportunities for your organisation to support purpose-driven initiatives and social impact projects.',
+    text: 'Fund a project through your organisation.',
     action: 'Explore sponsorship',
     type: 'sponsorship',
   },
   {
     title: 'Creative Collaboration',
-    text: 'Join us as a filmmaker, photographer, artist, writer or creative professional to tell stories that matter.',
+    text: 'Contribute film, photography, art or writing.',
     action: 'Propose a collaboration',
     type: 'creative-collaboration',
   },
   {
     title: 'Donate',
-    text: 'Express your interest in financially supporting the foundation and its future initiatives.',
-    action: 'Express your interest',
+    text: 'Ask how to make a financial contribution.',
+    action: 'Enquire about donating',
     type: 'donation',
   },
 ]
@@ -45,4 +45,5 @@ export const invitations: { title: string; type: EnquiryTypeId }[] = [
   { title: 'Partner With Us', type: 'partnership' },
   { title: 'Support a Programme', type: 'programme-support' },
   { title: 'Collaborate With Us', type: 'creative-collaboration' },
+  { title: 'Enquire About Donating', type: 'donation' },
 ]

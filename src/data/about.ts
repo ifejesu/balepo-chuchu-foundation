@@ -1,42 +1,27 @@
 export const story = {
-  lead: 'The Balepo Chuchu Foundation is a purpose-driven social impact initiative, committed to mental health awareness, emotional well-being, youth empowerment and inclusive community development.',
-  paragraphs: [
-    'Emotional struggles often go unnoticed. Harmful social expectations can teach people, and boys and young men in particular, to stay silent about what they are carrying. We exist to help change that: to challenge those expectations, to address the struggles that are overlooked, and to create meaningful opportunities for young people.',
-    'Our work places particular emphasis on underserved communities, young adults, vulnerable individuals and boys navigating emotional, social and developmental challenges.',
-    'We seek to do this through advocacy, education, creative storytelling, community engagement and strategic partnerships. Film, photography and art matter here because a story, honestly told, can help someone recognise their own.',
-  ],
-  belief:
-    'Every individual deserves to be heard, understood, supported and given the opportunity to thrive, regardless of their background or circumstances.',
+  lead: '“Be strong” can sound like encouragement. For a boy who is struggling, it can also sound like a reason to keep quiet.',
+  detail: 'That tension is why we bring storytelling and mentorship together. A young person might recognise their experience in a film long before they can put it into words. A mentor can ask what stood out and give them time to answer.',
 }
 
 export const values = [
-  { name: 'Compassion', text: 'We approach every individual with empathy, dignity and understanding.' },
-  { name: 'Inclusivity', text: 'We believe that support, opportunity and dignity should be accessible to everyone.' },
-  { name: 'Integrity', text: 'We are committed to transparency, accountability and responsible stewardship.' },
-  { name: 'Empowerment', text: 'We equip individuals with knowledge, confidence and practical opportunities for growth.' },
-  { name: 'Creativity', text: 'We use film, photography, art and storytelling to inspire awareness and social change.' },
-  { name: 'Community', text: 'We believe lasting impact comes through meaningful relationships and collective action.' },
-  { name: 'Hope', text: 'We believe that difficult circumstances do not have to define anyone’s future.' },
+  { name: 'Compassion', text: 'We listen without judgement and treat each person with care.' },
+  { name: 'Integrity', text: 'We speak honestly about what we can offer and keep our commitments.' },
+  { name: 'Inclusivity', text: 'We make room for people of different backgrounds and abilities to take part.' },
+  { name: 'Empowerment', text: 'We help young people make their own choices and develop practical skills.' },
+  { name: 'Accountability', text: 'We take responsibility for how we use resources and respond to feedback.' },
 ]
 
 export const communities = [
-  'Young people and young adults.',
-  'Boys and young men requiring mentorship and guidance.',
-  'Individuals experiencing emotional or social difficulties.',
-  'Students and emerging professionals.',
-  'Underserved and vulnerable communities.',
-  'Individuals whose experiences are often overlooked.',
+  'Young people in education or starting their careers',
+  'Boys and young men looking for mentors',
+  'People facing emotional or social difficulties with limited access to support',
 ]
 
 export const objectives = [
-  'Increase mental health literacy and reduce stigma.',
-  'Establish sustainable community support initiatives.',
-  'Create mentorship and development opportunities for boys and young people.',
-  'Equip underserved youth with creative and professional skills.',
-  'Produce impactful films and campaigns addressing social issues.',
-  'Build partnerships with organisations, institutions and development agencies.',
-  'Establish a transparent framework for evaluating community impact.',
+  'Build lasting relationships with local mentors and community organisations.',
+  'Give young creatives opportunities to tell their own stories on film.',
+  'Track programme outcomes and share what we learn.',
 ]
 
 export const accountability =
-  'We are a new foundation, and we intend to earn trust. We are committed to transparency, accountability and responsible stewardship in how we plan, partner and report on our work.'
+  'We want the people who take part in each programme to help us judge what works and what needs to change.'

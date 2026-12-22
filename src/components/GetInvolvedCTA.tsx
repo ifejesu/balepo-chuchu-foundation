@@ -17,8 +17,7 @@ export function GetInvolvedCTA() {
             There is a place for <em className="text-gold">you</em> in this work.
           </h2>
           <p className="mt-7 max-w-[34rem] text-ivory/90">
-            Whether you bring your time, expertise, creativity or resources, you can help create a future where more
-            people feel supported and empowered.
+            Share your time, offer your expertise or help fund a project.
           </p>
         </Reveal>
         <Reveal delay={100}>
@@ -46,7 +45,7 @@ export function ClosingCTA() {
       <div className="shell grid items-end gap-y-10 py-[clamp(5rem,3.5rem+6vw,9.5rem)] lg:grid-12">
         <Reveal className="lg:col-span-8">
           <h2 className="display text-hero">
-            Help us build a world where <em>everyone is seen.</em>
+            What could we <em>do together?</em>
           </h2>
         </Reveal>
         <Reveal delay={120} className="lg:col-span-3 lg:col-start-10 lg:pb-3">

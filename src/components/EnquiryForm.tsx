@@ -35,9 +35,9 @@ export function EnquiryForm() {
     const params = new URLSearchParams(search)
     const type = enquiryTypes.find((t) => t.id === params.get('enquiry'))?.id
     const interest = interests.find((i) => i.id === params.get('interest'))?.id
-    if (!type && !interest) return
-    setValues((v) => ({ ...v, type: type ?? 'programme-support', interest: interest ?? '' }))
-    setStatus((s) => (s === 'sent' ? 'idle' : s))
+    setValues((v) => ({ ...v, type: type ?? (interest ? 'programme-support' : 'general'), interest: interest ?? '' }))
+    setErrors({})
+    setStatus((s) => (s === 'sending' ? s : 'idle'))
   }, [search, key])
 
   useEffect(() => {
@@ -113,6 +113,11 @@ export function EnquiryForm() {
 
   return (
     <form ref={form} onSubmit={submit} noValidate aria-label="Enquiry" className="relative">
+      {values.type === 'donation' && (
+        <p className="mb-8 text-forest">
+          Ask us how to donate. No payment is taken here. Please leave bank and card details out of your message.
+        </p>
+      )}
       <div className="grid gap-x-10 gap-y-8 md:grid-cols-2">
         <Field field="name" label="Full name" error={errors.name}>
           <input {...input('name')} {...text('name')} type="text" autoComplete="name" />
@@ -186,7 +191,7 @@ export function EnquiryForm() {
 
       <div className="mt-10">
         <button type="submit" aria-disabled={status === 'sending'} className={`${buttonClass('forest')} w-full sm:w-auto aria-disabled:cursor-progress aria-disabled:opacity-80`}>
-          {status === 'sending' ? 'Sending your message' : 'Send Enquiry'}
+          {status === 'sending' ? 'Sending your message' : values.type === 'donation' ? 'Send Donation Enquiry' : 'Send Enquiry'}
           {status !== 'sending' && <Arrow />}
         </button>
         <div role="alert">

@@ -27,23 +27,14 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
             <div className="px-(--gutter) pb-16 pt-10 lg:px-14 lg:pt-8">
               {shown.status && <p className="label mb-5 text-forest">{shown.status}</p>}
               <h2 id="project-title" className="display text-title text-forest">{shown.title}</h2>
-              <p className="display text-lead mt-7 text-forest">{shown.description}</p>
-
-              <h3 className="mt-12 border-t border-forest/25 pt-6 font-semibold text-forest">Purpose</h3>
-              <p className="mt-2 max-w-[34rem]">{shown.purpose}</p>
-
-              <h3 className="mt-10 border-t border-forest/25 pt-6 font-semibold text-forest">Intended focus</h3>
-              <ul className="mt-2 max-w-[34rem]">
-                {shown.focus.map((item) => (
-                  <li key={item} className="relative py-1 pl-7 before:absolute before:left-0 before:top-[1.2em] before:h-px before:w-3.5 before:bg-terracotta">
-                    {item}
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-12 bg-sage p-7 text-forest lg:p-9">
-                <p className="display text-sub">Help bring this story to life.</p>
-                <p className="mb-6 mt-3 text-charcoal">We welcome conversations with partners who share this purpose.</p>
+              <p className="display text-lead mt-7 text-forest">{shown.purpose}</p>
+              <dl className="my-10 max-w-[34rem] border-t border-forest/25">
+                <dt className="mt-6 font-semibold text-forest">Who it’s for</dt>
+                <dd className="mt-2">{shown.audience}</dd>
+                <dt className="mt-6 font-semibold text-forest">Intended impact</dt>
+                <dd className="mt-2">{shown.impact}</dd>
+              </dl>
+              <div>
                 <ButtonLink to={enquiryLink('partnership', shown.id)} tone="forest" onClick={onClose}>
                   Partner on This Project
                 </ButtonLink>

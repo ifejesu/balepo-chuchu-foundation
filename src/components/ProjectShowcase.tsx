@@ -44,8 +44,7 @@ export function ProjectShowcase() {
             Stories that <em>start conversations.</em>
           </SectionHeading>
           <p className="max-w-[36rem] text-charcoal lg:col-span-5 lg:col-start-8 lg:pb-2">
-            Through creative storytelling and community-led initiatives, we explore the experiences that often go
-            unspoken and the possibilities that emerge when people are given a voice.
+            Three projects explore the pressure to stay strong, the choices young people face and the feelings we keep to ourselves.
           </p>
         </Reveal>
       </div>

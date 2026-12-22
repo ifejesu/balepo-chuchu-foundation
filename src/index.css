@@ -81,7 +81,7 @@
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: clamp(1rem, 2vw, 2rem);
 }
-@utility section-y { padding-block: clamp(5rem, 3rem + 7.5vw, 10rem); }
+@utility section-y { padding-block: clamp(5.5rem, 3.5rem + 7.5vw, 10rem); }
 @utility display {
   font-family: var(--font-display);
   font-weight: 370;

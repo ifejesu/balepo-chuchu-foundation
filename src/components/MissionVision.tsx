@@ -23,22 +23,3 @@ export function MissionVision() {
     </section>
   )
 }
-
-/** The quieter version on the About page: two ruled lines on sage. */
-export function MissionVisionCompact() {
-  return (
-    <section aria-label="Mission and vision" className="bg-sage text-forest">
-      <div className="shell py-[clamp(4rem,3rem+4vw,7rem)]">
-        {[
-          ['Our mission', mission],
-          ['Our vision', vision],
-        ].map(([title, text], i) => (
-          <Reveal key={title} className={`grid gap-y-4 lg:grid-12 ${i ? 'mt-10 border-t border-forest/25 pt-10 lg:mt-14 lg:pt-14' : ''}`}>
-            <h2 className="display text-sub italic lg:col-span-4">{title}</h2>
-            <p className="display text-lead lg:col-span-7 lg:col-start-6">{text}</p>
-          </Reveal>
-        ))}
-      </div>
-    </section>
-  )
-}

@@ -8,9 +8,6 @@ export const site = {
   countryCode: 'NG',
   description:
     'A Nigerian social impact organisation committed to promoting mental health awareness, strengthening emotional well-being and creating opportunities for young people to thrive.',
-  footerStatement:
-    'Promoting mental health awareness, strengthening emotional well-being and empowering young people through education, advocacy and storytelling.',
-
   /** Replace the typographic wordmark by setting `src` to a file in /public, e.g. '/logo.svg'. */
   logo: { lineOne: 'Balepo Chuchu', lineTwo: 'Foundation', src: '', srcOnDark: '' },
 
