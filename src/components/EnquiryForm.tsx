@@ -112,9 +112,12 @@ export function EnquiryForm() {
   })
 
   return (
-    <form ref={form} onSubmit={submit} noValidate aria-label="Enquiry" className="relative">
+    <form ref={form} onSubmit={submit} noValidate aria-labelledby="enquiry-title" className="relative">
+      <h3 id="enquiry-title" className="display text-sub mb-8 text-forest">
+        {values.type === 'general' ? 'Send us a message' : enquiryTypes.find((t) => t.id === values.type)?.label}
+      </h3>
       {values.type === 'donation' && (
-        <p className="mb-8 text-forest">
+        <p className="-mt-3 mb-9 max-w-[36rem]">
           Ask us how to donate. No payment is taken here. Please leave bank and card details out of your message.
         </p>
       )}

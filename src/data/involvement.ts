@@ -3,37 +3,37 @@ import type { EnquiryTypeId } from './enquiry'
 export const pathways: { title: string; text: string; action: string; type: EnquiryTypeId }[] = [
   {
     title: 'Become a Volunteer',
-    text: 'Give your time at a workshop or community event.',
+    text: 'Give your time and skills to our community activities.',
     action: 'Offer your time',
     type: 'volunteering',
   },
   {
     title: 'Partner With Us',
-    text: 'Plan a joint initiative with the foundation.',
+    text: 'Develop programmes with us that create lasting change.',
     action: 'Discuss a partnership',
     type: 'partnership',
   },
   {
     title: 'Support a Programme',
-    text: 'Offer equipment, expertise or space for a programme.',
+    text: 'Advance one area of our work with resources or expertise.',
     action: 'Choose a programme',
     type: 'programme-support',
   },
   {
     title: 'Corporate Sponsorship',
-    text: 'Fund a project through your organisation.',
+    text: 'Support purpose-driven projects through your organisation.',
     action: 'Explore sponsorship',
     type: 'sponsorship',
   },
   {
     title: 'Creative Collaboration',
-    text: 'Contribute film, photography, art or writing.',
+    text: 'Tell stories that matter through film, photography, art or writing.',
     action: 'Propose a collaboration',
     type: 'creative-collaboration',
   },
   {
     title: 'Donate',
-    text: 'Ask how to make a financial contribution.',
+    text: 'Ask how you can support the foundation financially.',
     action: 'Enquire about donating',
     type: 'donation',
   },
