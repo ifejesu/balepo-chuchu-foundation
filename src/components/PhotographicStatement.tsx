@@ -8,10 +8,10 @@ export function PhotographicStatement() {
       <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_bottom,rgb(9_28_23/0.72)_0%,rgb(9_28_23/0.12)_38%,rgb(9_28_23/0.12)_55%,rgb(9_28_23/0.82)_100%)]" />
       <div className="shell flex flex-1 flex-col justify-between gap-64 py-[clamp(4.5rem,9vw,8rem)]">
         <Reveal>
-          <p className="display text-title max-w-[11em]">Everyone deserves to be heard.</p>
+          <p className="display text-title max-w-[11em]">What do we leave unsaid</p>
         </Reveal>
         <Reveal delay={120} className="lg:self-end lg:text-right">
-          <p className="display text-title max-w-[13em] italic">Everyone deserves the opportunity to thrive.</p>
+          <p className="display text-title max-w-[13em] italic">when we say “I’m fine”?</p>
         </Reveal>
       </div>
     </section>

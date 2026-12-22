@@ -20,7 +20,6 @@ export function Footer() {
             <Link to="/" aria-label="Balepo Chuchu Foundation, home" className="inline-block">
               <Logo onDark large />
             </Link>
-            <p className="mt-7 max-w-[26rem] text-ivory/80">{site.footerStatement}</p>
           </div>
           <nav aria-label="Footer" className="md:col-span-5 md:col-start-8">
             <ul className="grid grid-cols-2 gap-x-8 gap-y-1">

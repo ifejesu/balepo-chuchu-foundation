@@ -22,8 +22,7 @@ export function PillarsAccordion() {
             <em>One shared purpose.</em>
           </SectionHeading>
           <p className="max-w-[30rem] text-charcoal lg:col-span-4 lg:col-start-9 lg:pb-2">
-            Our work brings together emotional well-being, practical opportunities, community support and creative
-            expression.
+            Explore each pillar to see how you can support the work.
           </p>
         </Reveal>
 
@@ -71,14 +70,6 @@ export function PillarsAccordion() {
                           className="mb-8 aspect-[4/3] sm:-ml-[5rem] lg:hidden"
                         />
                         <p className="max-w-[36rem]">{pillar.summary}</p>
-                        <h4 className="mt-8 font-semibold text-forest">Areas of focus</h4>
-                        <ul className="mt-3 max-w-[36rem] text-[1.0625rem] leading-normal">
-                          {pillar.focus.map((item) => (
-                            <li key={item} className="relative py-1.5 pl-7 before:absolute before:left-0 before:top-[1.15em] before:h-px before:w-3.5 before:bg-terracotta">
-                              {item}
-                            </li>
-                          ))}
-                        </ul>
                         <div className="mt-6 text-forest">
                           <TextLink to={enquiryLink('programme-support', pillar.id)}>
                             Support This Work<span className="sr-only">: {pillar.title}</span>
